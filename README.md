@@ -31,7 +31,6 @@ Features include:
 - Natural language parsing of times and quantities
 - Thorough documentation and tutorials
 
-
 ## Installation
 
 > **Note:** the released version on conda-forge and PyPI (0.1.1, from 2019) does not work on
@@ -50,7 +49,6 @@ pip install https://github.com/MechWolf/MechWolf/archive/refs/heads/master.zip
 The 2019 release (0.1.1) needs Python 3.10 or older.
 
 For more information about installation, as well as to learn about other installation options, please look at the full [installation instructions](docs/guide/installation.md).
-
 
 ## What can MechWolf do?
 
