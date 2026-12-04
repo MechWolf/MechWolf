@@ -77,4 +77,3 @@ pip install https://github.com/MechWolf/MechWolf/archive/refs/heads/master.zip
 ```
 
 This needs no git. With git installed, `pip install git+https://github.com/MechWolf/MechWolf.git` works too.
-````
