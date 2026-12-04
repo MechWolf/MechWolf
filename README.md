@@ -31,21 +31,26 @@ Features include:
 - Natural language parsing of times and quantities
 - Thorough documentation and tutorials
 
+
 ## Installation
 
-It's as easy as:
+> **Note:** the released version on conda-forge and PyPI (0.1.1, from 2019) does not work on
+> Python 3.12 or newer. Until 0.1.2 is released, install MechWolf from GitHub as below.
+> See the [changelog](CHANGELOG.md) for what has changed.
+
+Using [Miniforge](https://github.com/conda-forge/miniforge), which also provides Graphviz for
+apparatus diagrams:
 
 ```bash
-$ conda install -c conda-forge mechwolf
+conda create -n mechwolf -c conda-forge python=3.13 graphviz python-graphviz notebook pip
+conda activate mechwolf
+pip install https://github.com/MechWolf/MechWolf/archive/refs/heads/master.zip
 ```
 
-Or, to get the latest (but not necessarily stable) development branch:
-
-```bash
-$ pip install git+https://github.com/MechWolf/MechWolf.git
-```
+The 2019 release (0.1.1) needs Python 3.10 or older.
 
 For more information about installation, as well as to learn about other installation options, please look at the full [installation instructions](docs/guide/installation.md).
+
 
 ## What can MechWolf do?
 
