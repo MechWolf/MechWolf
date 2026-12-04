@@ -33,16 +33,18 @@ Features include:
 
 ## Installation
 
-It's as easy as:
+> **Note:** the released version on conda-forge and PyPI (0.1.1, from 2019) no longer works when
+> newly installed: it needs `pkg_resources`, which current versions of setuptools no longer include.
+> Until 0.1.2 is released, install MechWolf from GitHub as below.
+> See the [changelog](CHANGELOG.md) for what has changed.
+
+Using [Miniforge](https://github.com/conda-forge/miniforge), which also provides Graphviz for
+apparatus diagrams:
 
 ```bash
-$ conda install -c conda-forge mechwolf
-```
-
-Or, to get the latest (but not necessarily stable) development branch:
-
-```bash
-$ pip install git+https://github.com/MechWolf/MechWolf.git
+conda create -n mechwolf -c conda-forge python=3.13 graphviz python-graphviz notebook pip
+conda activate mechwolf
+pip install https://github.com/MechWolf/MechWolf/archive/refs/heads/master.zip
 ```
 
 For more information about installation, as well as to learn about other installation options, please look at the full [installation instructions](docs/guide/installation.md).
