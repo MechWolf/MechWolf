@@ -1,5 +1,11 @@
 # Installation
 
+::: warning
+The released version on Conda and PyPI (0.1.1, from 2019) does not work on Python 3.12 or newer,
+so the Conda and PyPI instructions below do not currently give a working installation on current Python.
+Until 0.1.2 is released, use [From source](#from-source).
+:::
+
 ## From Conda (recommended)
 
 The easiest way to get MechWolf and all its dependencies is to use [Conda](https://conda.io/en/latest/), an open source package manager.
@@ -61,8 +67,14 @@ See the installation instructions [here](https://graphviz.gitlab.io/download/).
 
 ## From source
 
-If you would like to use the development version of MechWolf, which is **not guaranteed to be safe or stable**, you can install MechWolf directly from the GitHub repository using the following command:
+To install the current development version, which works on Python 3.10 and newer, use
+[Miniforge](https://github.com/conda-forge/miniforge) (it also provides Graphviz) and run:
 
 ```
-$ pip install git+https://github.com/MechWolf/MechWolf.git
+conda create -n mechwolf -c conda-forge python=3.13 graphviz python-graphviz notebook pip
+conda activate mechwolf
+pip install https://github.com/MechWolf/MechWolf/archive/refs/heads/master.zip
 ```
+
+This needs no git. With git installed, `pip install git+https://github.com/MechWolf/MechWolf.git` works too.
+````
