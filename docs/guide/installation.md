@@ -1,8 +1,8 @@
 # Installation
 
 ::: warning
-The released version on Conda and PyPI (0.1.1, from 2019) does not work on Python 3.12 or newer,
-so the Conda and PyPI instructions below do not currently give a working installation on current Python.
+The released version on Conda and PyPI (0.1.1, from 2019) no longer works when newly installed:
+it needs `pkg_resources`, which current versions of setuptools no longer include.
 Until 0.1.2 is released, use [From source](#from-source).
 :::
 

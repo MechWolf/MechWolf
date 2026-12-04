@@ -33,8 +33,9 @@ Features include:
 
 ## Installation
 
-> **Note:** the released version on conda-forge and PyPI (0.1.1, from 2019) does not work on
-> Python 3.12 or newer. Until 0.1.2 is released, install MechWolf from GitHub as below.
+> **Note:** the released version on conda-forge and PyPI (0.1.1, from 2019) no longer works when
+> newly installed: it needs `pkg_resources`, which current versions of setuptools no longer include.
+> Until 0.1.2 is released, install MechWolf from GitHub as below.
 > See the [changelog](CHANGELOG.md) for what has changed.
 
 Using [Miniforge](https://github.com/conda-forge/miniforge), which also provides Graphviz for
@@ -45,8 +46,6 @@ conda create -n mechwolf -c conda-forge python=3.13 graphviz python-graphviz not
 conda activate mechwolf
 pip install https://github.com/MechWolf/MechWolf/archive/refs/heads/master.zip
 ```
-
-The 2019 release (0.1.1) needs Python 3.10 or older.
 
 For more information about installation, as well as to learn about other installation options, please look at the full [installation instructions](docs/guide/installation.md).
 

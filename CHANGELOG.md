@@ -4,7 +4,7 @@
 ------------------
 
 - Requires Python 3.10 or newer; supports up to Python 3.14.
-- Works on Python 3.12 and newer: the version is now read with `importlib.metadata` instead of `pkg_resources`, which recent setuptools no longer provides.
+- Works with current setuptools (81 and newer): the version is now read with `importlib.metadata` instead of `pkg_resources`, which setuptools no longer provides.
 - `Protocol.execute()` works on Python 3.11 and newer.
 - Added `HarvardSyringePump`, a driver for the Harvard Apparatus PHD Ultra syringe pump (infusion only).
 - Added more detailed logging to the GSIOC driver.
